@@ -170,3 +170,19 @@ repo:
 ```bash
 htpasswd -BnBC 12 '' < password.txt
 ```
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `VioletToolBox_PORT` | No | `8080` | HTTP listen port |
+| `VioletToolBox_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `VioletToolBox_DATABASE_LeiFengReneNAME` | No | `postgres` | DB username |
+| `VioletToolBox_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `VioletToolBox_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `VioletToolBox_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `VioletToolBox_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `VioletToolBox_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
