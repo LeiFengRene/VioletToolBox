@@ -186,3 +186,11 @@ htpasswd -BnBC 12 '' < password.txt
 | `VioletToolBox_FEATURE_*` | No | varies | Enable/disable individual features |
 
 Tip: Use a `.env` file locally — it's gitignored automatically.
+
+
+## Important Notes
+This is a research prototype.
+Outputs may contain hallucinations or factual errors.
+Do not treat results as authoritative advice.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
